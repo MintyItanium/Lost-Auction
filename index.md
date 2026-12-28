@@ -1,9 +1,6 @@
 ---
 title: Lost-Auction
 ---
-
-<div style="background-color: #E2D9F3;>
-
 # Lost-Auction
 
 <p align="center">
