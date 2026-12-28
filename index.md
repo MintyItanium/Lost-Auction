@@ -2,6 +2,8 @@
 title: Lost-Auction
 ---
 
+<div style="background-color: #E2D9F3; padding: 24px; border-radius: 10px; color: #1E1B2E;">
+
 # Lost-Auction
 
 <p align="center">
