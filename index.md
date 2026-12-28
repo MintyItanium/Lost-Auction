@@ -104,7 +104,7 @@ https://bstats.org/plugin/bukkit/Lost%20Auction/32291
 | Version | Supported          |
 | ------- | ------------------ |
 | 1.4.x   | ✅ |
-| 1.3.x   | ✅ |
+| 1.3.x   | ⚠️ |
 | 1.2.x   | ❌ |
 | 1.1.x   | ❌ |
 
