@@ -6,7 +6,6 @@ title: Lost-Auction
 
 <p align="center">
   <img alt="PaperMC 1.21 to 26.4" src="https://img.shields.io/badge/PaperMC-1.21--26.4-blue">
-  <img alt="Java 21 or newer" src="https://img.shields.io/badge/Java-21%2B-orange">
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green">
 </p>
 
